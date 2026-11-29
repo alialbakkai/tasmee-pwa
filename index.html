@@ -1,0 +1,16 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14532d"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png"><title>تسميع</title><link rel="stylesheet" href="style.css"></head><body>
+<header><b>تسميع</b><span class="sub">قالون عن نافع</span>
+<button id="night" aria-label="الوضع الليلي">🌙</button><button id="fminus" aria-label="تصغير">أ-</button><button id="fplus" aria-label="تكبير">أ+</button></header>
+<section class="bar"><select id="sura" aria-label="السورة"></select>
+<label>من الآية <input id="ayah" type="number" min="1" value="1"></label>
+<select id="mode" aria-label="الوضع"><option value="hidden">مخفي حتى القراءة</option><option value="train">تدريب (النص ظاهر)</option></select></section>
+<div id="note" role="status"></div>
+<main id="text" aria-live="polite"></main>
+<div id="live"></div>
+<footer><button id="mic" class="primary">🎙 ابدأ التسميع</button><button id="hint">💡 تلميح</button><button id="repeat">↺ إعادة الآية</button><button id="report">📋 التقرير</button></footer>
+<details id="typed"><summary>وضع التجربة بالكتابة (بدون ميكروفون)</summary><input id="typedIn" placeholder="اكتب ما قرأته ثم Enter" dir="rtl"></details>
+<dialog id="dlg"><div id="dlgBody"></div><button onclick="dlg.close()">إغلاق</button></dialog>
+<script src="data.js"></script><script src="engine.js"></script><script src="app.js"></script></body></html>
